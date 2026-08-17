@@ -1,0 +1,16 @@
+{
+  "name": "triage-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node --watch index.js",
+    "start": "node index.js",
+    "reset": "node -e \"const fs=require('fs');['data.db','data.db-wal','data.db-shm'].forEach(f=>fs.rmSync(f,{force:true}))\""
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5"
+  }
+}
